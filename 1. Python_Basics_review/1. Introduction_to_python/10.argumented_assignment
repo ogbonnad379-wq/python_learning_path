@@ -1,0 +1,45 @@
+Definition: Augmented assignment combines a binary operation with an assignment in one step. It takes a variable, applies an operation to it with another value, and stores the result back into the same variable.
+Example Code
+# Addition assignment 
+my_var = 10
+my_var += 5
+
+print(my_var) # 15
+
+# Subtraction assignment
+count = 14
+count -= 3
+
+print(count) # 11
+
+# Multiplication assignment 
+product = 65
+product *= 7
+
+print(product) # 455
+
+# Division assignment 
+price = 100
+price /= 4
+
+print(price) # 25.0
+
+# Floor Division assignment 
+total_pages = 23
+total_pages //= 5
+
+print(total_pages) # 4
+
+# Modulus assignment 
+bits = 35
+bits %= 2
+
+print(bits) # 1
+
+# Exponentiation assignment 
+power = 2
+power **= 3
+
+print(power) # 8
+
+There are other augmented assignment operators too, like those for bitwise operators. They include &=, ^=, >>=, and <<=.

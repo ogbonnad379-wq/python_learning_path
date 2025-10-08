@@ -1,0 +1,57 @@
+Definition:strings are immutable which means you can not change them after they have been created. In Python, you can use either single or double quotes. 
+It is recommended to chose a rule and stick with it:
+Example Code
+developer = 'Jessica'
+city = 'Los Angeles'
+
+Accessing Characters from Strings: You can access characters from strings by using bracket notation like this:
+Example Code
+my_str = "Hello world"
+
+print(my_str[0])  # H
+print(my_str[6])  # w
+
+print(my_str[-1])  # d
+print(my_str[-2]) # l
+
+Escaping Strings: You can use a backslash (\) if your string contains quotes like this:
+Example Code
+msg = 'It\'s a sunny day'
+quote = "She said, \"Hello!\""
+
+String Concatenation: To concatenate strings, you can use the + operator like this:
+Example Code
+developer = 'Jessica'
+print('My name is ' + developer + '.') # My name is Jessica
+Another way to concatenate strings is by using the += operator. This is used to perform concatenation and assignment in the same step like this:
+
+Example Code
+greeting = 'My name is '
+developer = 'Jessica.'
+
+greeting += developer
+print(greeting) # My name is Jessica.
+
+f-strings: This is short for formatted string literals. It allows you to handle interpolation and also do some concatenation with a compact and readable syntax:
+Example Code
+developer = 'Jessica'
+greeting = f'My name is {developer}.'
+print(greeting) # My name is Jessica.
+
+String Slicing: This is when you can extract portions of a string. Here is the basic syntax:
+Example Code
+str[start:stop:step]
+The start position represents the index where the extraction should be begin. The stop position is where the slice should end. This position is non inclusive. The step position represents the interval to increment for the slicing. Here are some examples:
+
+Example Code
+message = 'Python is fun!'
+
+print(message[0:6])  # Python
+print(message[7:])  # is fun!
+print(message[::2])  # Pto sfn
+
+Getting the Length of a String: The len() function is used to return the number of the characters in the string:
+Example Code
+developer = 'Jessica'
+
+print(len(developer)) # 7

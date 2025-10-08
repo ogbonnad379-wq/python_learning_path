@@ -1,0 +1,17 @@
+Definition: Decorators are a special kind of function in Python. They are like wrappers for other functions, so they take another function as an argument.
+
+Example Code
+def say_hello():
+    name = input('What is your name? ')
+    return 'Hello ' + name
+
+def uppercase_decorator(func):
+    def wrapper():
+        original_func = func()
+        modified_func = original_func.upper()
+        return modified_func
+    return wrapper
+
+say_hello_res = uppercase_decorator(say_hello)
+
+print(say_hello_res())

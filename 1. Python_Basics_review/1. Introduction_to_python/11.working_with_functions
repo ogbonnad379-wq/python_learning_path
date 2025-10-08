@@ -1,0 +1,37 @@
+Definition: Functions are reusable pieces of code that take inputs (arguments) and returns an output. To call a function, you need to reference the function name followed by a set of parenthesis:
+Example Code
+# Defining a function
+
+def get_sum(num_1, num_2):
+    return num_1 + num_2
+
+result = get_sum(3, 4) # function call
+print(result) # 7
+
+If a function does not explicitly return a value, then the default return value is None:
+
+Example Code
+def greet():
+    print('hello') 
+
+result = greet() # hello
+print(result) # None
+
+You can also supply default values to parameters like this:
+
+Example Code
+def get_sum(num_1, num_2=2):
+    return num_1 + num_2
+
+result = get_sum(3) 
+print(result) # 5
+
+If you call the function without the correct number of arguments, you will get a TypeError:
+
+Example Code
+def calculate_sum(a, b):
+    print(a + b)
+
+calculate_sum()
+
+# TypeError: calculate_sum() missing 2 required positional arguments: 'a' and 'b'

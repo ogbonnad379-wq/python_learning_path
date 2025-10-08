@@ -1,0 +1,23 @@
+Equal (==): Checks if two values are equal:
+Example Code
+print(3 == 4) # False
+
+Not equal (!=): Checks if two values are not equal:
+Example Code
+print(3 != 4) # True
+
+Strictly greater than (>): Checks if one value is greater than another:
+Example Code
+print(3 > 4) # False
+
+Strictly less than (<): Checks if one value is less than another:
+Example Code
+print(3 < 4) # True
+
+Greater than or equal(>=): Checks if one value is greater than or equal to another:
+Example Code
+print(3 >= 4) # False
+
+Less than or equal(<=): Checks if one value is less than or equal to another:
+Example Code
+print(3 <= 4) # True

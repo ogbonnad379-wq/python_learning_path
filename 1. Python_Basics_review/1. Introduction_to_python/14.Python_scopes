@@ -1,0 +1,32 @@
+Local Scope: This is when a variable declared inside a function or class can only be accessed within that function or class.
+Example Code
+def my_func():
+    num = 10
+    print(num)
+
+Enclosing Scope: This is when a function that's nested inside another function can access the variables of the function it's nested within.
+Example Code
+def outer_func():
+    msg = 'Hello there!'
+    
+    def inner_func():
+        print(msg)
+    inner_func()
+
+print(outer_func()) # Hello there!
+
+Global Scope: This refers to variables that are declared outside any functions or classes which can be accessed from anywhere in the program.
+Example Code
+tax = 0.70 
+
+def get_total(subtotal):
+    total = subtotal + (subtotal * tax)
+    return total
+
+print(get_total(100))  # 170.0
+
+Built-in Scope: Reserved names in Python for predefined functions, modules, keywords, and objects.
+Example Code
+print(str(45)) # '45'
+print(type(3.14)) # <class 'float'>
+print(isinstance(3, str)) # False

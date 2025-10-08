@@ -1,0 +1,9 @@
+Definition: In Python, every value has an inherent boolean value, or a built-in sense of whether it should be treated as True or False in a logical context. Many values are considered truthy, that is, they evaluate to True in a logical context. Others are falsy, meaning they evaluate to False. Here are some examples of falsy values:
+Example Code
+None
+False
+Integer 0
+Float 0.0
+Empty strings ''
+
+Other values like non-zero numbers, and non-empty strings are truthy.

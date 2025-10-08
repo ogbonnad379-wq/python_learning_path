@@ -1,0 +1,13 @@
+input() Function: This is used to prompt the user for some input:
+
+Example Code
+name = input('What is your name?') # User types 'Kolade' and presses Enter  
+print('Hello', name) # Hello Kolade
+
+int() Function: This is used to convert a number, boolean, or a numeric string into an integer:
+
+Example Code
+print(int(3.14)) # 3
+print(int('42')) # 42
+print(int(True)) # 1
+print(int(False)) # 0

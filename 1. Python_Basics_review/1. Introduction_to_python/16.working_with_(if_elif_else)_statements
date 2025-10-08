@@ -1,0 +1,33 @@
+if Statements: These are conditions used to determine if something is true or not. If the condition evaluates to True, then that block of code will run.
+Example Code
+age = 18
+if age >= 18:
+    print('You are an adult') # You are an adult
+
+elif Statement: These are conditions that come after an if statement. If the elif condition evaluates to True, then that block of code will run.
+Example Code
+age = 16
+if age >= 18:
+    print('You are an adult')
+elif age >= 13:
+    print('You are a teenager')  # You are a teenager
+
+else Clause: This will run if no other conditions evaluate to True.
+Example Code
+age = 12
+if age >= 18:
+    print('You are an adult')
+elif age >= 13:
+    print('You are a teenager')
+else:
+    print('You are a child')  # You are a child
+
+You can also use nested if statements like this:
+Example Code
+is_citizen = True
+age = 25
+if is_citizen:
+    if age >= 18:
+        print('You are eligible to vote') # You are eligible to vote
+else:
+    print('You are not eligible to vote')

@@ -1,0 +1,96 @@
+str.upper(): This returns a new string with all characters converted to uppercase:
+Example Code
+developer = 'Jessica'
+
+print(developer.upper()) # JESSICA
+
+str.lower(): This returns a new string with all characters converted to lowercase:
+Example Code
+developer = 'Jessica'
+
+print(developer.lower()) # jessica
+
+str.strip(): This returns a copy of the string with specified leading and trailing characters removed (if no argument is passed to the method, it removes leading and trailing whitespace).
+Example Code
+greeting = '  hello world  '
+
+trimmed_my_str = greeting.strip()
+print(trimmed_my_str)  # 'hello world'
+
+replace(): This returns a new string with all occurrences of the old string replaced by a new one.
+Example Code
+greeting = 'hello world'
+
+replaced_my_str = greeting.replace('hello', 'hi')
+print(replaced_my_str)  # 'hi world'
+
+split(): This is used to split a string into a list using a specified separator. A separator is a string specifying where the split should happen.
+Example Code
+dashed_name = 'example-dashed-name'
+
+split_words = dashed_name.split('-')
+print(split_words)  # ['example', 'dashed', 'name']
+
+join(): This is used to join elements of an iterable into a string with a separator. An iterable is a collection of elements that can be looped over like a list, string or a tuple.
+Example Code
+example_list = ['example', 'dashed', 'name']
+
+joined_str = ' '.join(example_list)
+print(joined_str)  # example dashed name
+
+str.startswith(prefix): This returns a boolean indicating if a string starts with the specified prefix:
+Example Code
+developer = 'Naomi'
+
+result = developer.startswith('N')
+print(result)  # True
+
+str.endswith(suffix): This returns a boolean indicating if a string ends with the specified suffix:
+Example Code
+developer = 'Naomi'
+
+result = developer.endswith('N')
+print(result)  # False
+
+str.find(): This returns the index for the first occurrence of a substring. If one is not found, then -1 is returned:
+Example Code
+developer = 'Naomi'
+
+result = developer.find('N')
+print(result)  # 0
+
+city = 'Los Angeles'
+print(city.find('New')) # -1
+
+str.count(substring): This counts how many times a substring appears in a string:
+Example Code
+city = 'Los Angeles'
+print(city.count('e')) # 2
+
+str.capitalize(): This returns a new string with the first character capitalized and the other characters lowercased:
+Example Code
+dessert = 'chocolate cake'
+print(dessert.capitalize()) # Chocolate cake
+
+str.isupper(): This returns True if all letters in the string are uppercase and False if otherwise:
+Example Code
+dessert = 'chocolate cake'
+print(dessert.isupper()) # False
+
+str.islower(): This returns True if all letters in the string are lowercase and False if otherwise:
+Example Code
+dessert = 'chocolate cake'
+
+print(dessert.islower()) # True
+str.title(): This returns a new string with the first letter of each word capitalized:
+Example Code
+city = 'los angeles'
+print(city.title()) # Los Angeles
+
+str.maketrans(): This method is used to create a table of 1 to 1 character mappings for translation. It is often used with the translate() method which applies that table to a string and return the translated result.
+Example Code
+trans_table = str.maketrans('abc', '123')
+print(trans_table) # {97: 49, 98: 50, 99: 51}
+
+result = 'abcabc'.translate(trans_table)
+print(result)  # 123123

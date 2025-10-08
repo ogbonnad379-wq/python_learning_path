@@ -1,0 +1,75 @@
+        Common Data Types in Python
+Introduction: Python is a dynamically-typed language like JavaScript, meaning you don't need to explicitly declare types for variables. The language knows what the type of a variable is based on what you assign to the variable.
+
+Integer: A whole number without decimals:
+Example Code
+my_integer_var = 10
+print('Integer:', my_integer_var) # Integer: 10
+
+Float: A number with decimals:
+Example Code
+my_float_var = 4.50
+print('Float:', my_float_var) # Float: 4.50
+
+Complex: A number with a real and imaginary part:
+Example Code
+my_complex_var = 3 + 4j
+print('Complex:', my_complex_var) # Complex: (3+4j)
+
+String: A sequence of characters wrapped in quotes:
+Example Code
+my_string_var = 'hello'
+print('String:', my_string_var) # String: hello
+
+Boolean: A value representing either True or False:
+Example Code
+my_boolean_var = True
+print('Boolean:', my_boolean_var) # Boolean: True
+
+Set: An unordered collection of unique elements:
+Example Code
+my_set_var = {7, 5, 8}
+print('Set:', my_set_var) # Set: {7, 5, 8}
+
+Dictionary: A collection of key-value pairs, enclosed in curly braces:
+Example Code
+my_dictionary_var = {"name": "Alice", "age": 25}
+print('Dictionary:', my_dictionary_var) # Dictionary: {'name': 'Alice', 'age': 25}
+
+Tuple: An immutable ordered collection, enclosed in parentheses:
+Example Code
+my_tuple_var = (7, 5, 8)
+print('Tuple:', my_tuple_var) # Tuple: (7, 5, 8)
+
+Range: A sequence of numbers, often used in loops:
+Example Code
+my_range_var = range(5)
+print(my_range_var) # range(0, 5)
+
+List: An ordered collection of elements that supports different data types:
+Example Code
+my_list = [22, 'Hello world', 3.14, True]
+print(my_list) # [22, 'Hello world', 3.14, True]
+
+None: A special value that represents the absence of a value:
+Example Code
+my_none_var = None
+print('None:', my_none_var) # None: None
+
+Immutable and Mutable Types
+Immutable Types: These types cannot change once declared, although you can point their variables at something new, which is called reassignment. They include integer, float, complex, boolean, string, tuple, range, and None.
+
+Mutable Types: These types can change once declared. You can add, remove, or update their items. They include collection types such as list, set, and dictionary.
+
+type() Function: To see the type for a variable, you can use the type() function like this:
+Example Code
+greeting = 'Hello there!'
+age = 21
+
+print(type(greeting)) # <class 'str'>
+print(type(age)) # <class 'int'>
+
+isinstance() Function: This is used to check if a variable matches a specific data type:
+Example Code
+print(isinstance('Hello world', str)) # True
+print(isinstance('John Doe', int)) # False
